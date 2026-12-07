@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "hundred-islands",
+    "name": "Hundred Islands National Park",
+    "town": "Alaminos City",
+    "category": "Nature",
+    "summary": "A cluster of more than a hundred limestone islets scattered across Lingayen Gulf, reached by boat from Lucap Wharf.",
+    "description": [
+      "The Hundred Islands are a group of small limestone islands in Lingayen Gulf, off the coast of Alaminos City. The count changes with the tide, which is part of the fun of visiting.",
+      "Boats leave from Lucap Wharf for island-hopping tours. Governor's, Quezon and Children's Islands have the most visitor facilities, and the waters around them are popular for swimming and snorkeling."
+    ],
+    "image": "/images/hundred-islands.svg",
+    "imageAlt": "Illustration of small green limestone islands rising from a calm blue sea",
+    "tips": ["Book boats at Lucap Wharf in the morning.", "Bring drinking water and sun protection.", "Check sea conditions before leaving."]
+  },
+  {
+    "slug": "cape-bolinao-lighthouse",
+    "name": "Cape Bolinao Lighthouse",
+    "town": "Bolinao",
+    "category": "Heritage",
+    "summary": "An American-era lighthouse on Punta Piedra Point that still guides ships along the western tip of Pangasinan.",
+    "description": [
+      "Cape Bolinao Lighthouse stands on a hill at Punta Piedra Point and was built in the early 1900s during the American period. It remains one of the tallest lighthouses in the Philippines.",
+      "The view over the West Philippine Sea from the grounds is a favourite at sunset, and the lighthouse is a short drive from Patar Beach."
+    ],
+    "image": "/images/bolinao-lighthouse.svg",
+    "imageAlt": "Illustration of a white lighthouse on a green hill overlooking the sea at sunset",
+    "tips": ["Visit late afternoon for the sunset.", "Combine with Patar Beach and the Enchanted Cave.", "Wear shoes for the uphill walk."]
+  },
+  {
+    "slug": "balungao-hot-spring",
+    "name": "Balungao Hot Spring",
+    "town": "Balungao",
+    "category": "Nature",
+    "summary": "Warm spring-fed pools at the foot of Mount Balungao in eastern Pangasinan, popular with families and day-trippers.",
+    "description": [
+      "The hot spring resort sits at the base of Mount Balungao, a hill in the eastern part of the province. Natural spring water feeds several pools of different temperatures.",
+      "The area also offers hiking trails and adventure activities, making it an easy day trip from Urdaneta City."
+    ],
+    "image": "/images/balungao-hot-spring.svg",
+    "imageAlt": "Illustration of steaming pools of water in front of a green mountain",
+    "tips": ["Weekdays are less crowded.", "Bring a change of clothes.", "Pair with a short hike on Mount Balungao."]
+  },
+  {
+    "slug": "manaoag-basilica",
+    "name": "Minor Basilica of Our Lady of Manaoag",
+    "town": "Manaoag",
+    "category": "Faith",
+    "summary": "One of the most visited pilgrimage churches in the Philippines, home of the image of Our Lady of the Rosary of Manaoag.",
+    "description": [
+      "The basilica in Manaoag draws pilgrims from across the country, especially on weekends and during Holy Week.",
+      "Visitors come to pray before the centuries-old image of Our Lady of the Rosary, light candles and visit the church museum."
+    ],
+    "image": "/images/manaoag-basilica.svg",
+    "imageAlt": "Illustration of a white church facade with a bell tower under a blue sky",
+    "tips": ["Dress modestly.", "Arrive early on weekends.", "Respect ongoing masses when taking photos."]
+  },
+  {
+    "slug": "patar-beach",
+    "name": "Patar Beach",
+    "town": "Bolinao",
+    "category": "Beach",
+    "summary": "A long stretch of fine, pale sand on Bolinao's western shore, close to the lighthouse and the Enchanted Cave.",
+    "description": [
+      "Patar Beach is known for its fine sand and clear water. It is quieter than many beaches in neighbouring provinces.",
+      "Several small resorts line the shore, and the lighthouse and caves of Bolinao are nearby."
+    ],
+    "image": "/images/patar-beach.svg",
+    "imageAlt": "Illustration of a pale sandy beach with gentle waves and palm trees",
+    "tips": ["Swim only in calm water.", "Bring cash for small resorts.", "Leave no trash on the sand."]
+  },
+  {
+    "slug": "enchanted-cave",
+    "name": "Enchanted Cave",
+    "town": "Bolinao",
+    "category": "Nature",
+    "summary": "A limestone cave in Bolinao with a clear, spring-fed pool that visitors can swim in.",
+    "description": [
+      "The Enchanted Cave is a limestone cave with a natural pool of clear spring water inside.",
+      "Steps lead down into the cave, where visitors can swim in the cool water under the rock ceiling."
+    ],
+    "image": "/images/enchanted-cave.svg",
+    "imageAlt": "Illustration of a cave opening with a clear turquoise pool inside",
+    "tips": ["Steps can be slippery.", "Bring a waterproof bag.", "Go early to avoid crowds."]
+  }
+]

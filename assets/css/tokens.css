@@ -1,0 +1,75 @@
+/* =============================================================
+   ATOM: Color Tokens (plus type, spacing, radius and motion tokens)
+   -------------------------------------------------------------
+   Single source of truth for the design system. Components never
+   use raw hex values; they reference these custom properties.
+   Every text/background pair listed in the manual meets WCAG 2.1
+   AA contrast (4.5:1 for body text, 3:1 for large text and UI).
+   ============================================================= */
+:root {
+  /* Brand palette: inspired by the Lingayen Gulf and Pangasinan salt beds */
+  --color-sea-900: #062f40;   /* deepest sea, footer background */
+  --color-sea-700: #0b4f6c;   /* primary brand colour */
+  --color-sea-500: #1b7a9e;   /* hover / accents */
+  --color-sea-100: #e3f1f6;   /* tinted surfaces */
+  --color-sand-600: #8a5a00;  /* accent text on light backgrounds */
+  --color-sand-400: #f2b84b;  /* sunlight accent, decorative only (focus halo) */
+  --color-sand-100: #fdf4e2;  /* warm surface */
+  --color-coral-700: #a63d2a; /* error / destructive */
+  --color-ink-900: #1a1f24;   /* body text */
+  --color-ink-600: #4a5560;   /* secondary text */
+  --color-ink-300: #a9b4bf;   /* borders */
+  --color-white: #ffffff;
+
+  /* Semantic aliases: what components actually use */
+  --color-bg: var(--color-white);
+  --color-surface: var(--color-sand-100);
+  --color-surface-alt: var(--color-sea-100);
+  --color-text: var(--color-ink-900);
+  --color-text-muted: var(--color-ink-600);
+  --color-primary: var(--color-sea-700);
+  --color-primary-hover: var(--color-sea-900);
+  --color-on-primary: var(--color-white);
+  --color-accent: var(--color-sand-600);
+  --color-border: var(--color-ink-300);       /* decorative dividers and card edges */
+  --color-border-strong: var(--color-ink-600); /* form fields: 7.6:1, meets 3:1 non-text contrast */
+  --color-focus: var(--color-sea-900);         /* focus ring: 14:1 on white */
+  --color-focus-halo: var(--color-sand-400);
+  --color-danger: var(--color-coral-700);
+
+  /* Typography: system fonts (zero download) and a fluid scale */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+
+  /* Spacing scale (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+  --shadow-card: 0 1px 2px rgb(6 47 64 / 0.08), 0 4px 12px rgb(6 47 64 / 0.08);
+  --shadow-card-hover: 0 2px 4px rgb(6 47 64 / 0.12), 0 10px 24px rgb(6 47 64 / 0.14);
+
+  --container-max: 72rem;
+  --tap-target: 44px; /* WCAG 2.5.5 recommended minimum */
+  --duration: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --duration: 0ms; }
+}
